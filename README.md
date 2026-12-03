@@ -2,7 +2,7 @@
 
 **TL;DR:** If you're looking to build a **web app** 💻, big or small, solo or in a huge team, shipping next week or in six months - I'm your man! 👩‍💻
 
-### Now in more letters:
+### Now in a bit more words:
 
 My name's Nadezhda (Nadia for short) and I am a senior frontend developer with 7+ years of building React and TypeScript applications across SaaS, edtech, and marketplace products with 1M+ DAU. 
 
